@@ -3,6 +3,7 @@ day: 12/08/2026
 title: The Great Christopher Buecheler Winter 2026 eBook Sale | Post | CWB Writing
 headline: The Great Christopher Buecheler Winter 2026 eBook Sale
 description: Every published Christopher Buecheler novel is on sale as an eBook through December 31st, 2026! Post - The Great Christopher Buecheler Winter 2026 eBook Sale - Christopher Buecheler's Author Site
+image: /_img/cwbwriting-winter-2026-sale-opengraph.jpg
 ---
 
 Happy holidays, everyone! It's time for a winter sale!
