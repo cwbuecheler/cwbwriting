@@ -17,3 +17,4 @@ jobs:
         port: 22
         localDir: ./public/
         remoteDir: cwbwriting.com/
+        removeExtraFilesOnServer: true
